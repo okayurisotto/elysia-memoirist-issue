@@ -22,3 +22,9 @@ Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'memoirist' imported from /pat
 
 Node.js v22.20.0
 ```
+
+## Update (November 3, 2025)
+
+In [elysiajs/elysia (commit 834e71b642f6a8b1ea3ee3118bc68576f0e9f23f)](https://github.com/elysiajs/elysia/commit/834e71b642f6a8b1ea3ee3118bc68576f0e9f23f), the dependency on `memoirist`, which had previously been listed under `devDependencies`, was moved to `dependencies`. This change appears to have fixed the issue. (The commit seems to merge several PRs into the main branch in preparation for a release, but I couldn’t locate a specific PR corresponding to this particular fix.)
+
+This fix has been applied since version 1.4.13. In this repository as well, the issue no longer occurs after running `pnpm update elysia@1.4.13`.
