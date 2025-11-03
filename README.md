@@ -8,7 +8,7 @@ node:internal/modules/package_json_reader:266
   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
         ^
 
-Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'memoirist' imported from /Users/okayurisotto/Desktop/elysia-memoirist-issue/node_modules/.pnpm/elysia@1.4.12_@sinclair+typebox@0.34.41_exact-mirror@0.2.2_@sinclair+typebox@0.34.41__f_bf7dc61f972650a5aad2fd9dc487f073/node_modules/elysia/dist/index.mjs
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'memoirist' imported from /path/to/elysia-memoirist-issue/node_modules/.pnpm/elysia@1.4.12_@sinclair+typebox@0.34.41_exact-mirror@0.2.2_@sinclair+typebox@0.34.41__f_bf7dc61f972650a5aad2fd9dc487f073/node_modules/elysia/dist/index.mjs
     at Object.getPackageJSONURL (node:internal/modules/package_json_reader:266:9)
     at packageResolve (node:internal/modules/esm/resolve:767:81)
     at moduleResolve (node:internal/modules/esm/resolve:853:18)
